@@ -1,0 +1,21 @@
+{
+    "configurations": [
+        {
+            "name": "MinGW64",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "C:/c++/mingw64/include",
+                "C:/c++/mingw64/include/c++/13.2.0",
+                "C:/c++/mingw64/lib/gcc/x86_64-w64-mingw32/13.2.0/include",
+                "C:/c++/mingw64/include/c++/13.2.0/x86_64-w64-mingw32/bits",
+                "C:/c++/mingw64/include/c++/13.2.0/x86_64-w64-mingw32"
+            ],
+            "defines": [],
+            "compilerPath": "C:/c++/mingw64/bin/g++",
+            "cStandard": "c11",
+            "cppStandard": "gnu++17",
+            "intelliSenseMode": "gcc-x64"
+        }
+    ],
+    "version": 4
+}
